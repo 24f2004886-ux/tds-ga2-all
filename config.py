@@ -1,15 +1,14 @@
 # ==========================================
 # MASTER CONFIGURATION CHEAT SHEET
-# Fill these in with your unique assigned values from the Exam Portal!
 # ==========================================
 
-# 1. Your IITM Email
+# 1. Your IITM Email (Ensure it matches exactly)
 EMAIL = "24f2004886@ds.study.iitm.ac.in"
 
 # 2. Q1: CORS Allowed Origin
 Q1_ALLOWED_ORIGIN = "https://dash-vfhtis.example.com"
 
-# 3. Q2: OAuth JWKS (Issuer, Audience, and Public Key)
+# 3. Q2: OAuth JWKS (Enclose value within TRIPLE QUOTES)
 ISSUER = "https://idp.exam.local"
 AUDIENCE = "tds-5gwqhnn1.apps.exam.local"
 PUBLIC_KEY_PEM = """-----BEGIN PUBLIC KEY-----
@@ -22,24 +21,24 @@ SI6iyrYbKR0NEBSqq4XkadEjsCs4F1RncsS4LlgniT7GlkL9Mce3b0wGLs9/7ZIX
 dQIDAQAB
 -----END PUBLIC KEY-----"""
 
-# 4. Q3: 12-Factor Config (Manually merge the variables)
+# 4. Q3: 12-Factor Config (Values extracted from your layers)
 Q3_PORT = 8857
 Q3_WORKERS = 9
 Q3_DEBUG = False
 Q3_LOG_LEVEL = "error"
 
-# 5. Q5: Analytics (Find the API key in the Q5 instruction tab)
+# 5. Q5: Analytics API key
 Q5_API_KEY = "ak_puhfzugkwquvpq71ofpt2ak4"
 
-# 6. Q9: Idempotency & Rate Limit (Find total orders and rate limit)
+# 6. Q9: Idempotency & Rate Limit
 Q9_TOTAL_ORDERS = 56
 Q9_RATE_LIMIT = 19
 
-# 7. Q10: Middleware Rate Limit (Find allowed origin and rate limit)
+# 7. Q10: Middleware Rate Limit
 Q10_ALLOWED_ORIGIN = "https://app-bo8ejc.example.com"
 Q10_RATE_LIMIT = 8
 
 # ==========================================
-# FIXED VARIABLES (Do not change these)
+# FIXED VARIABLES
 # ==========================================
-EXAM_PORTAL_ORIGIN = "https://exam.sanand.workers.dev/tds-2026-05-ga2"
+EXAM_PORTAL_ORIGIN = "https://exam.sanand.workers.dev"
