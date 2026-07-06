@@ -45,4 +45,4 @@ Q10_RATE_LIMIT = 8
 # ==========================================
 # FIXED VARIABLES (Do not change these)
 # ==========================================
-EXAM_PORTAL_ORIGIN = "https://exam.sanand.workers.dev"
+EXAM_PORTAL_ORIGIN = "https://exam.sanand.workers.dev/tds-2026-05-ga2"
